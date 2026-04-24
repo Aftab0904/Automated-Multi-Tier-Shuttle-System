@@ -1,0 +1,18 @@
+AUTO-CAD ELECTRICAL DESIGN NOTES
+----------------------------------
+Project: Automated Multi-Tier Shuttle System
+Sheet: Sensor Layout & Control Panel Wiring
+
+1. Sensor Integration (PNP/NPN):
+   - Photo-eyes (PE) at every 5th bay for positioning verification.
+   - Laser distance sensors for shuttle-to-elevator alignment.
+   - Emergency Stop (E-Stop) loop integrated across all tiers.
+
+2. Control Panel (CP-102):
+   - Main Controller: Siemens S7-1500 PLC (represented in Maestro Emulation).
+   - Distributed I/O: ET 200SP modules for tier-level feedback.
+   - Power: 480V AC for elevators, 24V DC for shuttle charging rails.
+
+3. Cable Management:
+   - Flexible Igus chain used for power delivery to moving shuttle rails.
+   - AutoCAD Schematic Ref: DWG-ASRS-ELECT-001 through 012.
